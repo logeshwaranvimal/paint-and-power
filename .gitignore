@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Builds
+dist/
+build/
+coverage/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs & temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
+
+# Uploads (dev local uploads)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Testing
+playwright-report/
+test-results/
+blob-report/
+
+# IDE
+.vscode/
+.idea/
